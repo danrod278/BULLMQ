@@ -1,0 +1,23 @@
+{
+  "name": "bullmq",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:api": "node src/api.js",
+    "start:worker": "node src/worker.js",
+    "emailBullmq": "run-p start:api start:worker"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bullmq": "^5.56.9",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "npm-run-all": "^4.1.5",
+    "redis": "^5.8.0"
+  }
+}
